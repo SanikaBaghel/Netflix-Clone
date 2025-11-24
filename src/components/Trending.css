@@ -1,0 +1,79 @@
+.trending-container {
+  position: relative;
+  margin: 20px;
+  color: white;
+}
+
+.trending-container h2 {
+  margin-bottom: 15px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.trending-slider {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  scroll-behavior: smooth;
+  padding-bottom: 20px;
+}
+
+.trending-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.movie-card {
+  position: relative;
+  min-width: 180px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: scale(1.1);
+}
+
+.movie-card img {
+  width: 180px;
+  height: 260px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.ranking {
+  position: absolute;
+  bottom: -15px;
+  left: 10px;
+  font-size: 60px;
+  font-weight: bold;
+  color: white;
+  text-shadow: 3px 3px 15px rgba(0, 0, 0, 1);
+}
+
+/* Arrows */
+.left-btn,
+.right-btn {
+  position: absolute;
+  top: 55%;
+  transform: translateY(-50%);
+  font-size: 40px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 5px;
+  z-index: 10;
+}
+
+.left-btn {
+  left: -5px;
+}
+
+.right-btn {
+  right: -5px;
+}
+
+.left-btn:hover,
+.right-btn:hover {
+  transform: scale(1.2) translateY(-50%);
+}
