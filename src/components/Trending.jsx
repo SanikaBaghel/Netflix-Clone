@@ -10,42 +10,36 @@ const movies = [
   },
   {
     id: 2,
-    title: "Jolly LLB 3",
-    img: "https://www.vegamovies-nl.plus/wp-content/uploads/2025/09/Jolly-LLB-3-200x300.jpg",
-    url: "https://www.youtube.com/watch?v=video2"
-  },
-  {
-    id: 3,
     title: "Stranger Things",
     img: "https://wallpaperaccess.com/full/825392.jpg",
     url: "https://www.youtube.com/watch?v=b9EkMc79ZSU"
   },
   {
-    id: 4,
+    id: 3,
     title: "Kurukshetra",
     img: "https://tse1.mm.bing.net/th/id/OIP.8ccC89rHG4pSzSfK2PkaKgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
     url: "https://www.youtube.com/watch?v=video3"
   },
   {
-    id: 5,
+    id: 4,
     title: "Mirzapur",
     img: "https://tse4.mm.bing.net/th/id/OIP.TwHm93DY-FPMAp-KiKdQrAHaLH?rs=1&pid=ImgDetMain&o=7&rm=3",
     url: "https://www.youtube.com/watch?v=video4"
   },
   {
-    id: 6,
+    id: 5,
     title: "Idli Kadhai",
     img: "https://tse4.mm.bing.net/th/id/OIP.FWUwk7MSkn8YsX5FUI9klgEsC0?rs=1&pid=ImgDetMain&o=7&rm=3",
     url: "https://www.youtube.com/watch?v=video4"
   },
   {
-    id: 7,
+    id: 6,
     title: "Squid Games",
     img:"https://tse4.mm.bing.net/th/id/OIP.3QaO5Mz161fB_ml9wQCwYAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
     url: "https://www.youtube.com/watch?v=video4"
   },
   {
-    id: 8,
+    id: 7,
     title: "Queen Of Tears",
     img:"https://th.bing.com/th/id/R.67f86cba3c1667af43780121d8c74585?rik=wDUd7qMUF0K2lw&riu=http%3a%2f%2fwww.teampcheng.com%2fblog%2fwp-content%2fuploads%2f2024%2f03%2fQueen-of-Tears-Main-KA.jpg&ehk=HL8LfvRoAmn1Rk7IchQw7tIRxHiZVQNux4WrwLkU9og%3d&risl=&pid=ImgRaw&r=0",
     url: "https://www.youtube.com/watch?v=video4"

@@ -1,0 +1,120 @@
+.banner-section {
+  width: 100%;
+  position: relative;
+  color: white;
+}
+
+.banner-container {
+  position: relative;
+  width: 100%;
+  height: 70vh;
+  background: black;
+  overflow: hidden;
+}
+
+/* Background Image */
+.banner-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Overlay */
+.banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, black, rgba(0, 0, 0, 0.7), transparent);
+}
+
+/* Content */
+.banner-content {
+  position: relative;
+  z-index: 20;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 48px;
+  max-width: 550px;
+}
+
+.banner-title {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.banner-tag {
+  color: #ff4444;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.banner-subtitle {
+  font-size: 18px;
+  color: #ddd;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+/* Buttons */
+.banner-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.btn-play {
+  background: white;
+  color: black;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-info {
+  background: rgba(80, 80, 80, 0.7);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Rating */
+.banner-rating {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Trending */
+.trending-wrapper {
+  margin-top: 20px;
+  padding-left: 48px;
+}
+
+.trending-list {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 16px;
+}
+
+.trending-item {
+  width: 160px;
+  height: 100px;
+  background: #555;
+  border-radius: 8px;
+  flex-shrink: 0;
+}

@@ -8,8 +8,10 @@ const Navbar = () => {
       alignItems: "center",
       backgroundColor: "black",
       color: "red",
-      fontSize: "30px",
-      fontWeight: "bold"
+      fontSize: "40px",
+      fontWeight: "bold",
+      fontFamily: "'Bebas Neue', sans-serif",
+      letterSpacing: "4px"
     }}>
       NETFLIX
     </div>
